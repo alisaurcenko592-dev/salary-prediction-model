@@ -1,0 +1,43 @@
+{
+  "stack": [
+    "Backend Python/Java",
+    "Data Analyst",
+    "Data Science / ML",
+    "DevOps / MLOps",
+    "Frontend JS/React",
+    "Product Manager",
+    "QA Engineer",
+    "System Analyst"
+  ],
+  "city": [
+    "Другой регион",
+    "Екатеринбург",
+    "Казань",
+    "Москва",
+    "Нижний Новгород",
+    "Новосибирск",
+    "Санкт-Петербург"
+  ],
+  "education": [
+    "PhD",
+    "Бакалавр",
+    "Магистр",
+    "Среднее специальное"
+  ],
+  "work_format": [
+    "Гибрид",
+    "Офис",
+    "Удалёнка"
+  ],
+  "english_level": [
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "experience_years_range": [
+    0,
+    20
+  ]
+}
